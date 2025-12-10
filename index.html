@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our online courses — Catalog</title>
+
+  <!-- Use a system font stack; replace with Inter or another font if available -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="page">
+    <main class="catalog" role="main" aria-labelledby="catalogTitle">
+      <header class="catalog__head">
+        <div class="catalog__heading">
+          <p class="catalog__small">ENJOY YOUR STUDYING!</p>
+          <h1 id="catalogTitle" class="catalog__title">Our online courses</h1>
+        </div>
+
+        <div class="controls">
+          <div class="controls__filters" id="filters" aria-label="Фильтр по категориям"></div>
+
+          <label class="search" for="searchInput" aria-hidden="false">
+            <input id="searchInput" class="search__input" placeholder="Search courses..." aria-label="Поиск курса" />
+            <svg class="search__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6" fill="none"></circle>
+              <path d="M21 21l-4.5-4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+
+          </label>
+        </div>
+      </header>
+
+      <section id="grid" class="catalog__grid" aria-live="polite">
+        <!-- cards injected by JS -->
+      </section>
+
+      <div class="catalog__footer">
+        <button id="loadMore" class="load-more-btn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span>Load more</span>
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
